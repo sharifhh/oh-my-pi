@@ -3,6 +3,14 @@
 ## [Unreleased]
 
 ## [19.8.6] - 2026-12-20
+### Added
+
+- `/live` calls end after 10 minutes without speech or agent work, so a forgotten or muted call stops billing by the minute; set `live.idleStopMinutes` to change the wait or `0` to keep calls open ([#23409](https://github.com/can1357/oh-my-pi/pull/23409) by [@camjac251](https://github.com/camjac251))
+
+### Changed
+
+- The subagent tray and the Tape list running and queued agents newest first; rows still never move as agents work.
+- Snapcompact keeps the start of its history archive identical from one compaction to the next and marks it for Anthropic prompt caching, so the first request after a repeat compaction reads that part from cache instead of writing it again: in one measured session this cut cache writes on that request from 84K to 58K tokens and its cost by 30%.
 
 ### Fixed
 
