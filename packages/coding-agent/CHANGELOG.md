@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- Compaction settings can now trim cold requests after an account change or cache expiry, including tool continuations. Set **Fresh Handoff Above** to start a fresh context if automatic compaction leaves too much history.
+
 ## [19.8.6] - 2026-12-20
 ### Added
 
