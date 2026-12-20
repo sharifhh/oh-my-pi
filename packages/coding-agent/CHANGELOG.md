@@ -4,6 +4,9 @@
 
 ### Added
 
+- Fresh handoffs can keep a recent tail and quote user instructions. Configure when repeated low-savings compactions should hand off instead.
+- After Snapcompact, agents can look up missing decisions in the original dialogue at `history://current/archive`.
+
 - Compaction settings can now trim cold requests after an account change or cache expiry, including tool continuations. Set **Fresh Handoff Above** to start a fresh context if automatic compaction leaves too much history.
 
 ## [19.8.6] - 2026-12-20
