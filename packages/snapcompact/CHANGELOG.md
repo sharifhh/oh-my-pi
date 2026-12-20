@@ -12,7 +12,7 @@
 - Imaged archives open with their head text and leading high-quality frames, which the next compaction normally renders byte-identically, and mark the last of them as a prompt-cache anchor; `Archive.stableFrames` records the count ([#23510](https://github.com/can1357/oh-my-pi/pull/23510) by [@sharifhh](https://github.com/sharifhh))
 ### Fixed
 
-- The archive's reading notes say later turns supersede earlier ones and that imaged pages are as binding as the plain text. Before, they told the reader to rely exactly on the plain text, which in a long session is mostly its first turns, so stale opening instructions could outrank later corrections ([#23552](https://github.com/can1357/oh-my-pi/pull/23552) by [@sharifhh](https://github.com/sharifhh))
+- The archive's reading notes tell the model that a later user instruction overrides an earlier one and that image and text pages are equivalent records, so the user's later corrections take precedence over stale opening instructions ([#23552](https://github.com/can1357/oh-my-pi/pull/23552) by [@sharifhh](https://github.com/sharifhh))
 
 ## [19.5.1] - 2026-12-11
 
